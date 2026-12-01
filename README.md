@@ -1,5 +1,7 @@
 # 京都沉浸式旅遊 Kyoto Immersive Travel
 
+**線上版：[https://ctsqadepart-cyber.github.io/kyoto-immersive/](https://ctsqadepart-cyber.github.io/kyoto-immersive/)**（手機也能開啟；加入主畫面可全螢幕使用）
+
 類似 Google Immersive View 的**日本京都 3D 互動旅遊網站**，範圍涵蓋京都市區與京都府各地（宇治、天橋立、伊根、美山）。在真實地形上飛行、點選景點進入沉浸環繞、看實景照片與環景、聽語音導覽，並可模擬整條旅遊路線。電腦與手機都能使用，可直接部署到 GitHub Pages。
 
 **不使用任何付費 API，也不需要任何金鑰**（Mapillary 街景為選用，見下方說明）。
