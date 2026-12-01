@@ -1,0 +1,132 @@
+[
+ {
+  "id": "higashiyama",
+  "bbox": [
+   135.77,
+   34.993,
+   135.788,
+   35.007
+  ],
+  "file": "data/buildings/higashiyama.json"
+ },
+ {
+  "id": "sanjusangendo",
+  "bbox": [
+   135.767,
+   34.984,
+   135.776,
+   34.9925
+  ],
+  "file": "data/buildings/sanjusangendo.json"
+ },
+ {
+  "id": "fushimi",
+  "bbox": [
+   135.768,
+   34.964,
+   135.779,
+   34.971
+  ],
+  "file": "data/buildings/fushimi.json"
+ },
+ {
+  "id": "toji",
+  "bbox": [
+   135.742,
+   34.976,
+   135.753,
+   34.985
+  ],
+  "file": "data/buildings/toji.json"
+ },
+ {
+  "id": "nijo",
+  "bbox": [
+   135.742,
+   35.01,
+   135.756,
+   35.018
+  ],
+  "file": "data/buildings/nijo.json"
+ },
+ {
+  "id": "heian",
+  "bbox": [
+   135.777,
+   35.011,
+   135.788,
+   35.021
+  ],
+  "file": "data/buildings/heian.json"
+ },
+ {
+  "id": "ginkakuji",
+  "bbox": [
+   135.79,
+   35.02,
+   135.802,
+   35.03
+  ],
+  "file": "data/buildings/ginkakuji.json"
+ },
+ {
+  "id": "kinkakuji",
+  "bbox": [
+   135.714,
+   35.03,
+   135.735,
+   35.044
+  ],
+  "file": "data/buildings/kinkakuji.json"
+ },
+ {
+  "id": "arashiyama",
+  "bbox": [
+   135.665,
+   35.008,
+   135.683,
+   35.02
+  ],
+  "file": "data/buildings/arashiyama.json"
+ },
+ {
+  "id": "daigoji",
+  "bbox": [
+   135.815,
+   34.947,
+   135.825,
+   34.956
+  ],
+  "file": "data/buildings/daigoji.json"
+ },
+ {
+  "id": "byodoin",
+  "bbox": [
+   135.802,
+   34.886,
+   135.813,
+   34.893
+  ],
+  "file": "data/buildings/byodoin.json"
+ },
+ {
+  "id": "ine",
+  "bbox": [
+   135.278,
+   35.665,
+   135.296,
+   35.682
+  ],
+  "file": "data/buildings/ine.json"
+ },
+ {
+  "id": "miyama",
+  "bbox": [
+   135.616,
+   35.307,
+   135.628,
+   35.315
+  ],
+  "file": "data/buildings/miyama.json"
+ }
+]

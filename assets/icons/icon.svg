@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 網站圖示：夜空、夕陽與朱紅鳥居 -->
+  <rect width="64" height="64" rx="14" fill="#0f1720"/>
+  <circle cx="32" cy="40" r="13" fill="#ffb547"/>
+  <path d="M8 13 L56 13 L53 19 L11 19 Z" fill="#e0483a"/>
+  <rect x="14" y="25" width="36" height="4" fill="#e0483a"/>
+  <rect x="30" y="19" width="4" height="6" fill="#e0483a"/>
+  <rect x="19" y="19" width="5" height="36" fill="#e0483a"/>
+  <rect x="40" y="19" width="5" height="36" fill="#e0483a"/>
+</svg>

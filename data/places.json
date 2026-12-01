@@ -1,0 +1,1219 @@
+{
+ "regions": [
+  {
+   "id": "higashiyama",
+   "name": {
+    "zh-TW": "東山",
+    "ja": "東山",
+    "en": "Higashiyama"
+   }
+  },
+  {
+   "id": "rakuhoku",
+   "name": {
+    "zh-TW": "洛北・洛西",
+    "ja": "洛北・洛西",
+    "en": "North & West Kyoto"
+   }
+  },
+  {
+   "id": "rakuchu",
+   "name": {
+    "zh-TW": "洛中・洛南",
+    "ja": "洛中・洛南",
+    "en": "Central & South Kyoto"
+   }
+  },
+  {
+   "id": "kyotofu",
+   "name": {
+    "zh-TW": "京都府各地",
+    "ja": "京都府各地",
+    "en": "Around Kyoto Prefecture"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "kiyomizu-dera",
+   "region": "higashiyama",
+   "category": "temple",
+   "coords": [
+    135.785,
+    34.99483
+   ],
+   "elevation": 110.8,
+   "camera": {
+    "heading": 100,
+    "pitch": -28,
+    "range": 750
+   },
+   "name": {
+    "zh-TW": "清水寺",
+    "ja": "清水寺",
+    "en": "Kiyomizu-dera"
+   },
+   "summary": {
+    "zh-TW": "懸空於音羽山崖上的「清水舞台」，可俯瞰整個京都市街，是京都最具代表性的寺院。",
+    "ja": "音羽山の崖にせり出した「清水の舞台」から京都の町並みを一望できる、京都を代表する寺院です。",
+    "en": "Kyoto's most iconic temple, whose wooden 'stage' juts out from the cliffs of Mt. Otowa over the city."
+   },
+   "history": {
+    "zh-TW": "相傳 778 年僧人延鎮在音羽瀑布旁結庵，之後由坂上田村麻呂建造佛殿。現在的本堂是 1633 年德川家光重建，屬國寶；舞台高約 13 公尺，以巨大櫸木柱以「懸造」工法組成，不用一根釘子。日文俗語「從清水舞台跳下去」形容下定重大決心。1994 年登錄為世界遺產「古都京都的文化財」之一。",
+    "ja": "778年、僧・延鎮が音羽の滝のほとりに庵を結んだのが始まりと伝わり、のちに坂上田村麻呂が仏殿を建てました。現在の本堂は1633年に徳川家光が再建した国宝で、高さ約13メートルの舞台は欅の柱を組んだ「懸造り」で、釘を一本も使っていません。「清水の舞台から飛び降りる」は大きな決断のたとえです。1994年に世界遺産「古都京都の文化財」に登録されました。",
+    "en": "Tradition holds that the monk Enchin built a hermitage by Otowa Falls in 778, and the general Sakanoue no Tamuramaro later built a hall. The present main hall, a National Treasure, was rebuilt in 1633 by the shogun Tokugawa Iemitsu. Its stage, about 13 m high, rests on a lattice of zelkova pillars joined without a single nail. 'Jumping off the stage at Kiyomizu' is a Japanese idiom for making a bold decision. It is part of the Historic Monuments of Ancient Kyoto World Heritage Site (1994)."
+   },
+   "tips": {
+    "zh-TW": "音羽瀑布分三道水流，分別象徵學業、戀愛與長壽；春秋兩季有夜間特別參拜。",
+    "ja": "音羽の滝の三筋の水は学業・恋愛・延命長寿のご利益があるといわれます。春と秋には夜間特別拝観があります。",
+    "en": "The three streams of Otowa Falls are said to bring success in study, love and long life. Special night viewings are held in spring and autumn."
+   },
+   "photos": [
+    {
+     "file": "Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
+     "author": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Kiyomizu-dera (18199680391).jpg",
+     "author": "Reginald Pentinio",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "Kiyomizu Dera In Autumn (245582905).jpeg",
+     "author": "Siegfried Ehret",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Kiyomizu-dera, Kyōto-shi, Japan (Unsplash).jpg",
+     "author": "Jimmy Bay jimmymystic",
+     "license": "CC0"
+    },
+    {
+     "file": "A Nightlit Kiyomizudera Temple In Kyoto (137129223).jpeg",
+     "author": "Harald Johnsen",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "清水寺",
+    "en": "Kiyomizu-dera",
+    "zh": "清水寺"
+   },
+   "buildings": "higashiyama"
+  },
+  {
+   "id": "fushimi-inari",
+   "region": "rakuchu",
+   "category": "shrine",
+   "coords": [
+    135.77339,
+    34.9672
+   ],
+   "elevation": 47.9,
+   "camera": {
+    "heading": 80,
+    "pitch": -26,
+    "range": 950
+   },
+   "name": {
+    "zh-TW": "伏見稻荷大社（千本鳥居）",
+    "ja": "伏見稲荷大社（千本鳥居）",
+    "en": "Fushimi Inari Taisha (Thousand Torii)"
+   },
+   "summary": {
+    "zh-TW": "全日本約三萬座稻荷神社的總本宮，朱紅色鳥居如隧道般綿延至稻荷山頂。",
+    "ja": "全国に約3万社ある稲荷神社の総本宮。朱色の鳥居がトンネルのように稲荷山の山頂まで続きます。",
+    "en": "Head shrine of some 30,000 Inari shrines across Japan, where tunnels of vermilion torii climb Mt. Inari."
+   },
+   "history": {
+    "zh-TW": "相傳創建於 711 年，由渡來系氏族秦氏在稻荷山祭祀稻荷神。稻荷神原為五穀豐收之神，後來也成為商業繁盛之神，狐狸被視為神明的使者。自江戶時代起，信眾為了祈願或還願而奉納鳥居，山中鳥居據說多達約一萬座，最著名的就是「千本鳥居」。",
+    "ja": "711年、渡来系の秦氏が稲荷山に神を祀ったのが始まりと伝わります。稲荷神はもともと五穀豊穣の神で、のちに商売繁盛の神としても信仰を集め、狐は神の使いとされます。江戸時代以降、願いが「通る」ようにと鳥居を奉納する習わしが広まり、山中の鳥居は約1万基ともいわれます。",
+    "en": "The shrine is said to have been founded in 711, when the Hata clan enshrined the Inari deity on the mountain. Originally a god of rice harvests, Inari also became the patron of business prosperity, with foxes as divine messengers. Since the Edo period worshippers have donated torii gates in thanks or hope, and the mountain is said to hold around 10,000 of them."
+   },
+   "tips": {
+    "zh-TW": "鳥居 24 小時開放；登上稻荷山頂來回約 2～3 小時，清晨或傍晚人潮較少。",
+    "ja": "参拝は24時間可能。稲荷山の山頂まで往復2〜3時間ほど。早朝や夕方は比較的空いています。",
+    "en": "The grounds never close. The round trip to the summit takes 2–3 hours; early morning and evening are quietest."
+   },
+   "photos": [
+    {
+     "file": "Les Torii du sanctuaire shintô Fushimi Inari (Kyoto, Japon) (42099620125).jpg",
+     "author": "Jean-Pierre Dalbéra from Paris, France",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "Fushimi-Inari-taisha sembon-torii in Japan 2011 16 (7024878341).jpg",
+     "author": "Yiannis Theologos Michellis",
+     "license": "CC0"
+    },
+    {
+     "file": "Fushimiinari-taisha, naihaiden-1.jpg",
+     "author": "Saigen Jiro",
+     "license": "CC0"
+    },
+    {
+     "file": "Le sanctuaire shintô Fushimi Inari (Kyoto, Japon) (42099509415).jpg",
+     "author": "Jean-Pierre Dalbéra from Paris, France",
+     "license": "CC BY 2.0"
+    }
+   ],
+   "wiki": {
+    "ja": "伏見稲荷大社",
+    "en": "Fushimi Inari-taisha",
+    "zh": "伏見稻荷大社"
+   },
+   "buildings": "fushimi"
+  },
+  {
+   "id": "kinkakuji",
+   "region": "rakuhoku",
+   "category": "temple",
+   "coords": [
+    135.7285,
+    35.0395
+   ],
+   "elevation": 99.4,
+   "camera": {
+    "heading": 170,
+    "pitch": -28,
+    "range": 650
+   },
+   "name": {
+    "zh-TW": "金閣寺（鹿苑寺）",
+    "ja": "金閣寺（鹿苑寺）",
+    "en": "Kinkaku-ji (Golden Pavilion)"
+   },
+   "summary": {
+    "zh-TW": "貼滿金箔的舍利殿倒映在鏡湖池上，是室町時代北山文化的象徵。",
+    "ja": "金箔に覆われた舎利殿が鏡湖池に映る、室町時代の北山文化を象徴する寺院です。",
+    "en": "A gold-leafed pavilion mirrored in Kyōko-chi pond — the symbol of Muromachi-era Kitayama culture."
+   },
+   "history": {
+    "zh-TW": "1397 年室町幕府第三代將軍足利義滿建造山莊「北山殿」，他去世後依遺願改為禪寺。金閣三層各採不同建築風格：一層為寢殿造、二層為武家造、三層為禪宗佛殿造。1950 年金閣遭僧人縱火燒毀，三島由紀夫據此寫成小說《金閣寺》；1955 年重建，1987 年重新貼上金箔。1994 年登錄世界遺產。",
+    "ja": "1397年、室町幕府三代将軍・足利義満が山荘「北山殿」を造営し、没後に遺言で禅寺となりました。金閣は三層それぞれ寝殿造・武家造・禅宗仏殿造と異なる様式です。1950年に放火で焼失し、三島由紀夫の小説『金閣寺』の題材となりました。1955年に再建、1987年に金箔が張り替えられています。1994年世界遺産登録。",
+    "en": "In 1397 the third Ashikaga shogun, Yoshimitsu, built the Kitayama villa here; it became a Zen temple after his death, as he wished. Each of the pavilion's three floors uses a different style: aristocratic, samurai and Zen. A monk burned it down in 1950, inspiring Mishima Yukio's novel 'The Temple of the Golden Pavilion'. It was rebuilt in 1955 and re-gilded in 1987, and became a World Heritage Site in 1994."
+   },
+   "tips": {
+    "zh-TW": "晴天上午順光時金閣最耀眼；冬季下雪時的「雪金閣」更是夢幻。",
+    "ja": "晴れた午前中は順光で金閣が最も輝きます。雪の日の「雪化粧の金閣」は格別です。",
+    "en": "The pavilion shines brightest on sunny mornings; after snowfall it is unforgettable."
+   },
+   "photos": [
+    {
+     "file": "Water reflection of Kinkaku-ji Temple a sunny day, Kyoto, Japan.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Kinkaku-ji6.jpg",
+     "author": "dconvertini",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Kinkaku-ji26.jpg",
+     "author": "dconvertini",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Kinkaku-ji16.jpg",
+     "author": "dconvertini",
+     "license": "CC BY-SA 2.0"
+    }
+   ],
+   "wiki": {
+    "ja": "鹿苑寺",
+    "en": "Kinkaku-ji",
+    "zh": "鹿苑寺"
+   },
+   "buildings": "kinkakuji"
+  },
+  {
+   "id": "ginkakuji",
+   "region": "higashiyama",
+   "category": "temple",
+   "coords": [
+    135.79833,
+    35.02667
+   ],
+   "elevation": 96.5,
+   "camera": {
+    "heading": 80,
+    "pitch": -30,
+    "range": 650
+   },
+   "name": {
+    "zh-TW": "銀閣寺（慈照寺）與哲學之道",
+    "ja": "銀閣寺（慈照寺）と哲学の道",
+    "en": "Ginkaku-ji & the Philosopher's Path"
+   },
+   "summary": {
+    "zh-TW": "簡樸幽靜的銀閣與白砂庭園，展現「侘寂」之美；門前的哲學之道是著名的賞櫻散步道。",
+    "ja": "簡素で静かな銀閣と白砂の庭に「わび・さび」の美が息づきます。門前の哲学の道は桜の名所です。",
+    "en": "A quiet, understated pavilion and white-sand garden embody wabi-sabi; the canal-side Philosopher's Path outside is famed for cherry blossoms."
+   },
+   "history": {
+    "zh-TW": "室町幕府第八代將軍足利義政於 1482 年起建造山莊「東山殿」，去世後改為禪寺。觀音殿「銀閣」完成於 1489 年，實際上從未貼過銀箔，屬國寶。這裡孕育了茶道、花道等「東山文化」。哲學之道約 2 公里，因哲學家西田幾多郎常在此沉思散步而得名。",
+    "ja": "室町幕府八代将軍・足利義政が1482年から山荘「東山殿」を造営し、没後に禅寺となりました。1489年完成の観音殿「銀閣」に銀箔が張られたことはなく、国宝に指定されています。茶道や華道につながる「東山文化」が花開いた地です。約2キロの哲学の道は、哲学者・西田幾多郎が思索しながら歩いたことから名付けられました。",
+    "en": "The eighth Ashikaga shogun, Yoshimasa, began his Higashiyama villa in 1482; it became a Zen temple after his death. The Kannon Hall, or Silver Pavilion, completed in 1489, was never actually covered in silver; it is a National Treasure. The tea ceremony and flower arranging grew out of the 'Higashiyama culture' fostered here. The 2-km Philosopher's Path is named after the philosopher Nishida Kitarō, who walked it in thought."
+   },
+   "tips": {
+    "zh-TW": "庭園中的「銀沙灘」與「向月台」以白砂堆成；哲學之道 4 月初櫻花最美。",
+    "ja": "白砂を盛った「銀沙灘」と「向月台」は必見。哲学の道の桜は4月上旬が見頃です。",
+    "en": "Don't miss the sculpted white-sand 'Ginshadan' and 'Kōgetsudai'. The path's cherries peak in early April."
+   },
+   "photos": [
+    {
+     "file": "Silver Pavilion (Ginkaku) 20260921.jpg",
+     "author": "掬茶",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Ginkakuji Fall1.jpg",
+     "author": "Jmhullot",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Ginkakuji Kō getsudai.jpg",
+     "author": "Jmhullot",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Ginkakuji fall 2.jpg",
+     "author": "Jmhullot",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "慈照寺",
+    "en": "Ginkaku-ji",
+    "zh": "慈照寺"
+   },
+   "buildings": "ginkakuji"
+  },
+  {
+   "id": "arashiyama",
+   "region": "rakuhoku",
+   "category": "nature",
+   "coords": [
+    135.6745,
+    35.015
+   ],
+   "elevation": 39.7,
+   "camera": {
+    "heading": 285,
+    "pitch": -22,
+    "range": 1400
+   },
+   "name": {
+    "zh-TW": "嵐山（渡月橋・竹林小徑）",
+    "ja": "嵐山（渡月橋・竹林の小径）",
+    "en": "Arashiyama (Togetsukyō & Bamboo Grove)"
+   },
+   "summary": {
+    "zh-TW": "橫跨桂川的渡月橋襯著四季山色，竹林小徑的翠綠竹海是京都最上鏡的風景之一。",
+    "ja": "桂川に架かる渡月橋と四季の山並み、竹林の小径の青竹は京都屈指の絶景です。",
+    "en": "Togetsukyō Bridge spans the Katsura River against seasonal hills, and the bamboo grove is one of Kyoto's most photographed sights."
+   },
+   "history": {
+    "zh-TW": "嵐山自平安時代起就是貴族遊船賞景的別墅勝地。渡月橋相傳在 9 世紀初建，13 世紀龜山上皇見月亮彷彿渡橋而過，因而命名；現在的橋於 1934 年完成。附近的天龍寺由足利尊氏於 1339 年為悼念後醍醐天皇而建，為世界遺產。",
+    "ja": "嵐山は平安時代から貴族が舟遊びを楽しんだ別荘地です。渡月橋は9世紀に架けられたと伝わり、13世紀に亀山上皇が「くまなき月の渡るに似る」と詠んだことが名の由来とされます。現在の橋は1934年の完成です。近くの天龍寺は1339年に足利尊氏が後醍醐天皇の菩提を弔うために創建した世界遺産です。",
+    "en": "Since the Heian period Arashiyama has been a retreat where aristocrats enjoyed boating. A bridge is said to have stood here since the 9th century; it was named Togetsukyō ('moon-crossing bridge') after Emperor Kameyama remarked in the 13th century that the moon seemed to cross it. The current bridge dates from 1934. Nearby Tenryū-ji, founded by Ashikaga Takauji in 1339 in memory of Emperor Go-Daigo, is a World Heritage Site."
+   },
+   "tips": {
+    "zh-TW": "竹林小徑清晨人最少；秋季紅葉與保津川遊船也很推薦。點「展望台視角」可直接進入竹林。",
+    "ja": "竹林の小径は早朝が空いています。秋の紅葉や保津川下りもおすすめ。「展望台から見る」で竹林へ移動します。",
+    "en": "Visit the bamboo grove at dawn to avoid crowds. Autumn leaves and the Hozu River boat ride are also highlights. Tap 'Viewpoint' to jump into the bamboo grove."
+   },
+   "photos": [
+    {
+     "file": "Togetsukyo in Kyoto Arashiyama.jpg",
+     "author": "Blue Lotus from Arashiyama, Kyoto",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "2021 Sagano Bamboo forest in Arashiyama, Kyoto, Japan.jpg",
+     "author": "Naokijp",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Arashiyama - Bamboo Forest, Kyoto, Japan1.jpg",
+     "author": "dconvertini",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Hogon-in.jpg",
+     "author": "ccfarmer (Prst)",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "viewpoint": {
+    "coords": [
+     135.6713,
+     35.017
+    ],
+    "elevation": 59.9
+   },
+   "wiki": {
+    "ja": "嵐山",
+    "en": "Arashiyama",
+    "zh": "嵐山 (京都市)"
+   },
+   "buildings": "arashiyama"
+  },
+  {
+   "id": "nijo-castle",
+   "region": "rakuchu",
+   "category": "palace",
+   "coords": [
+    135.74854,
+    35.01401
+   ],
+   "elevation": 40.8,
+   "camera": {
+    "heading": 200,
+    "pitch": -32,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "二條城",
+    "ja": "二条城",
+    "en": "Nijō Castle"
+   },
+   "summary": {
+    "zh-TW": "德川家康為將軍上洛所建的城，江戶幕府在此開始，也在此宣告結束。",
+    "ja": "徳川家康が将軍の上洛時の宿所として築いた城。江戸幕府の始まりと終わりを見届けた場所です。",
+    "en": "Built by Tokugawa Ieyasu as the shogun's Kyoto residence — the place where the Edo shogunate began and ended."
+   },
+   "history": {
+    "zh-TW": "1603 年德川家康在此舉行就任征夷大將軍的賀禮；1867 年第十五代將軍德川慶喜在二之丸御殿大廣間向諸藩表明「大政奉還」，延續約 260 年的江戶幕府就此走入歷史。二之丸御殿為國寶，走廊的「鶯聲地板」走動時會發出鳥鳴般的聲響。1994 年登錄世界遺產。",
+    "ja": "1603年、徳川家康はここで将軍就任の祝賀を行いました。1867年には十五代将軍・徳川慶喜が二の丸御殿の大広間で大政奉還を諸藩に表明し、約260年続いた江戸幕府は幕を閉じました。国宝の二の丸御殿の廊下は、歩くと鳥のような音が鳴る「鶯張り」で知られます。1994年世界遺産登録。",
+    "en": "Tokugawa Ieyasu celebrated his appointment as shogun here in 1603, and in 1867 the fifteenth shogun, Tokugawa Yoshinobu, announced the return of power to the emperor in the Ninomaru Palace — ending some 260 years of shogunate rule. The palace, a National Treasure, is famous for its 'nightingale floors' that chirp underfoot. World Heritage Site since 1994."
+   },
+   "tips": {
+    "zh-TW": "二之丸御殿內禁止攝影；春季夜間點燈時城內櫻花非常壯觀。",
+    "ja": "二の丸御殿の内部は撮影禁止。春のライトアップでは城内の桜が見事です。",
+    "en": "Photography is not allowed inside the Ninomaru Palace. The spring illumination of the castle's cherry trees is spectacular."
+   },
+   "photos": [
+    {
+     "file": "Nijo Castle 171206 (25260148398).jpg",
+     "author": "Gordon Cheung from Hong Kong",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "NijoCastleOutside.jpg",
+     "author": "User:David Turner",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Nijo Castle 17.JPG",
+     "author": "Reggaeman",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "The stone wall of Nijo-jo.jpg",
+     "author": "Tomomarusan",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "二条城",
+    "en": "Nijō Castle",
+    "zh": "二條城"
+   },
+   "buildings": "nijo"
+  },
+  {
+   "id": "gion",
+   "region": "higashiyama",
+   "category": "townscape",
+   "coords": [
+    135.7752,
+    35.0037
+   ],
+   "elevation": 39.5,
+   "camera": {
+    "heading": 60,
+    "pitch": -34,
+    "range": 600
+   },
+   "name": {
+    "zh-TW": "祇園・花見小路與八坂神社",
+    "ja": "祇園・花見小路と八坂神社",
+    "en": "Gion, Hanamikōji & Yasaka Shrine"
+   },
+   "summary": {
+    "zh-TW": "石板路兩旁是格子窗的茶屋，運氣好能遇見藝妓、舞妓；街的盡頭是祇園祭的八坂神社。",
+    "ja": "石畳の両側に格子戸のお茶屋が並び、芸妓・舞妓に出会えることも。通りの先には祇園祭の八坂神社があります。",
+    "en": "Lattice-fronted teahouses line the stone lanes, where you may glimpse geiko and maiko; at the end stands Yasaka Shrine, home of the Gion Festival."
+   },
+   "history": {
+    "zh-TW": "祇園原是八坂神社的門前町，江戶時代起茶屋林立，發展成京都最具代表性的花街。八坂神社的祇園祭起源於 869 年為平息瘟疫舉行的「御靈會」，每年 7 月整整一個月，山鉾巡行已登錄聯合國教科文組織無形文化遺產。花見小路上的「一力亭」更與忠臣藏故事有關。",
+    "ja": "祇園は八坂神社の門前町として発展し、江戸時代にお茶屋が立ち並ぶ京都随一の花街となりました。八坂神社の祇園祭は、869年に疫病退散を祈った「御霊会」が起源とされ、7月の一か月間にわたって行われます。山鉾巡行はユネスコ無形文化遺産です。花見小路の「一力亭」は忠臣蔵の物語でも知られます。",
+    "en": "Gion grew up as the gateway town of Yasaka Shrine and, with its teahouses, became Kyoto's foremost geisha district in the Edo period. The shrine's Gion Festival traces back to a rite held in 869 to ward off plague; it lasts all of July, and its float procession is on UNESCO's Intangible Heritage list. The Ichiriki teahouse on Hanamikōji appears in the tale of the 47 rōnin."
+   },
+   "tips": {
+    "zh-TW": "請勿追逐或未經同意拍攝藝妓、舞妓；花見小路旁的部分私人巷道禁止拍照。",
+    "ja": "芸妓・舞妓さんの無断撮影やつきまといは禁止。花見小路周辺の私道では撮影禁止の場所があります。",
+    "en": "Never follow or photograph geiko and maiko without permission. Photography is banned in some private lanes off Hanamikōji."
+   },
+   "photos": [
+    {
+     "file": "Hanamikoji-dori.jpg",
+     "author": "xiquinhosilva",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "150124 Gion Kyoto Japan01s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "祇園 - panoramio (2).jpg",
+     "author": "gorian21",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "South Tower Gate of Yasaka Shrine in Kyoto, 20240820 1706 5167.jpg",
+     "author": "Jakub Hałun",
+     "license": "CC BY 4.0"
+    },
+    {
+     "file": "Paper Lanterns (26895561415).jpg",
+     "author": "Adrián Pérez from Helsinki, Finland",
+     "license": "CC BY-SA 2.0"
+    }
+   ],
+   "wiki": {
+    "ja": "花見小路通",
+    "en": "Hanami Lane",
+    "zh": "花見小路通"
+   },
+   "buildings": "higashiyama"
+  },
+  {
+   "id": "kyoto-gosho",
+   "region": "rakuchu",
+   "category": "palace",
+   "coords": [
+    135.76222,
+    35.02528
+   ],
+   "elevation": 52.8,
+   "camera": {
+    "heading": 180,
+    "pitch": -30,
+    "range": 1300
+   },
+   "name": {
+    "zh-TW": "京都御所",
+    "ja": "京都御所",
+    "en": "Kyoto Imperial Palace"
+   },
+   "summary": {
+    "zh-TW": "明治維新前歷代天皇居住的皇宮，被廣大的京都御苑森林所環繞。",
+    "ja": "明治維新まで歴代天皇が住まわれた皇居。広大な京都御苑の森に囲まれています。",
+    "en": "The emperors' residence until the Meiji Restoration, set in the vast woodland of Kyoto Gyoen park."
+   },
+   "history": {
+    "zh-TW": "此處自 1331 年起成為皇居，直到 1869 年明治天皇遷往東京為止。現存建築大多於 1855 年重建，正殿「紫宸殿」曾舉行大正與昭和天皇的即位禮。2016 年起不需預約即可免費參觀。",
+    "ja": "1331年からこの地が皇居となり、1869年に明治天皇が東京へ移られるまで続きました。現在の建物の多くは1855年の再建で、正殿の紫宸殿では大正・昭和天皇の即位礼が行われました。2016年から予約なしで無料参観できます。",
+    "en": "This site served as the imperial residence from 1331 until Emperor Meiji moved to Tokyo in 1869. Most buildings were rebuilt in 1855, and the enthronements of the Taishō and Shōwa emperors were held in the Shishinden ceremonial hall. Since 2016 visitors can enter free of charge without a reservation."
+   },
+   "tips": {
+    "zh-TW": "入場需接受行李檢查，週一（逢假日順延）休息；御苑的櫻花與梅花都很美。",
+    "ja": "入場時に手荷物検査があります。月曜休（祝日の場合は翌日）。御苑の梅や桜も見事です。",
+    "en": "Bags are checked at the entrance; closed Mondays (or the next day after a holiday). The park's plum and cherry trees are lovely."
+   },
+   "photos": [
+    {
+     "file": "Kyoto-gosho Kenreimon (open).JPG",
+     "author": "Saigen Jiro",
+     "license": "CC0"
+    },
+    {
+     "file": "Japan 2010 DSCN3593 (5373547826).jpg",
+     "author": "Marko Kudjerski from Toronto, Canada",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "京都御所 御常御殿 - panoramio.jpg",
+     "author": "Takuya Ichihara",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Kyoto Imperial Palace, Kyoto, Garden - panoramio (1).jpg",
+     "author": "josef knecht",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "京都御所",
+    "en": "Kyoto Imperial Palace",
+    "zh": "京都御所"
+   }
+  },
+  {
+   "id": "heian-jingu",
+   "region": "higashiyama",
+   "category": "shrine",
+   "coords": [
+    135.7825,
+    35.016
+   ],
+   "elevation": 51.2,
+   "camera": {
+    "heading": 10,
+    "pitch": -30,
+    "range": 750
+   },
+   "name": {
+    "zh-TW": "平安神宮",
+    "ja": "平安神宮",
+    "en": "Heian Shrine"
+   },
+   "summary": {
+    "zh-TW": "朱紅色的大鳥居與宮殿，重現了千年前平安京皇宮的風貌。",
+    "ja": "朱塗りの大鳥居と社殿が、千年前の平安京の宮殿の姿を伝えます。",
+    "en": "A giant vermilion torii and palace-style halls recreating the look of Heian-kyō's imperial court."
+   },
+   "history": {
+    "zh-TW": "1895 年為紀念平安遷都 1100 年而建，主祭神為遷都的桓武天皇，1940 年再合祀孝明天皇。社殿以約八分之五比例重現平安京大內裏的「朝堂院」。高約 24 公尺的大鳥居完成於 1929 年。每年 10 月 22 日的「時代祭」與葵祭、祇園祭並稱京都三大祭。",
+    "ja": "1895年、平安遷都1100年を記念して創建され、遷都を行った桓武天皇を祀ります（1940年に孝明天皇を合祀）。社殿は平安京の朝堂院を約8分の5の規模で再現したものです。高さ約24メートルの大鳥居は1929年の完成。10月22日の時代祭は、葵祭・祇園祭と並ぶ京都三大祭の一つです。",
+    "en": "Built in 1895 for the 1,100th anniversary of the capital's move to Heian-kyō, the shrine honours Emperor Kanmu, who founded the city (Emperor Kōmei was added in 1940). Its halls recreate the Heian palace's state compound at about five-eighths scale. The 24-m torii was completed in 1929. The Jidai Festival on 22 October is one of Kyoto's three great festivals."
+   },
+   "tips": {
+    "zh-TW": "社殿後方的「神苑」是近代日本庭園的名作，春季的紅枝垂櫻特別出名。",
+    "ja": "社殿の奥の「神苑」は近代日本庭園の名作で、春の紅しだれ桜が有名です。",
+    "en": "The Shin-en garden behind the halls is a masterpiece of modern Japanese landscaping, famous for its weeping cherries in spring."
+   },
+   "photos": [
+    {
+     "file": "Okazaki Nishitennocho, Sakyo Ward, Kyoto, Kyoto Prefecture 606-8341, Japan - panoramio (7).jpg",
+     "author": "肖红军",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Heian-jingû Shintô Shrine - Chôzuya.jpg",
+     "author": "Yanajin33",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Heian Shrine 2009-04-07 (3484407641).jpg",
+     "author": "KimonBerlin",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Heian Shrine 2009-04-07 (3484405969).jpg",
+     "author": "KimonBerlin",
+     "license": "CC BY-SA 2.0"
+    }
+   ],
+   "panorama": {
+    "file": "Courtyard of Heian Jingu (2616076789).jpg",
+    "author": "syvwlch",
+    "license": "CC BY 2.0",
+    "width": 6619,
+    "height": 1726
+   },
+   "wiki": {
+    "ja": "平安神宮",
+    "en": "Heian Shrine",
+    "zh": "平安神宮"
+   },
+   "buildings": "heian"
+  },
+  {
+   "id": "toji",
+   "region": "rakuchu",
+   "category": "temple",
+   "coords": [
+    135.74778,
+    34.98056
+   ],
+   "elevation": 23.5,
+   "camera": {
+    "heading": 40,
+    "pitch": -24,
+    "range": 700
+   },
+   "name": {
+    "zh-TW": "東寺（教王護國寺）",
+    "ja": "東寺（教王護国寺）",
+    "en": "Tō-ji (Kyōōgokoku-ji)"
+   },
+   "summary": {
+    "zh-TW": "高約 55 公尺的五重塔是日本最高的木造塔，也是京都車站附近的地標。",
+    "ja": "高さ約55メートルの五重塔は日本一高い木造塔で、京都駅近くのランドマークです。",
+    "en": "Its five-storey pagoda, about 55 m tall, is Japan's tallest wooden tower and a landmark near Kyoto Station."
+   },
+   "history": {
+    "zh-TW": "東寺於 796 年建於平安京正門羅城門東側，是守護都城的官寺。823 年嵯峨天皇將其賜給空海（弘法大師），成為真言密教的根本道場。現在的五重塔是 1644 年由德川家光捐建，講堂內 21 尊佛像構成「立體曼荼羅」。1994 年登錄世界遺產。",
+    "ja": "東寺は796年、平安京の正門・羅城門の東に国家鎮護の官寺として創建されました。823年に嵯峨天皇から空海（弘法大師）に下賜され、真言密教の根本道場となります。現在の五重塔は1644年に徳川家光の寄進で再建されたもので、講堂には21体の仏像による「立体曼荼羅」が並びます。1994年世界遺産登録。",
+    "en": "Tō-ji was founded in 796 beside Rashōmon, the main gate of Heian-kyō, as a state temple guarding the capital. In 823 Emperor Saga entrusted it to the monk Kūkai, and it became the central seminary of Shingon esoteric Buddhism. The current pagoda was donated by Tokugawa Iemitsu in 1644, and the lecture hall's 21 statues form a 'three-dimensional mandala'. World Heritage Site since 1994."
+   },
+   "tips": {
+    "zh-TW": "每月 21 日舉行「弘法市」跳蚤市場；春秋夜間點燈時五重塔倒映池面。",
+    "ja": "毎月21日には「弘法市」が開かれます。春秋のライトアップでは五重塔が池に映ります。",
+    "en": "The Kōbō-san flea market is held on the 21st of every month. At spring and autumn illuminations the pagoda is reflected in the pond."
+   },
+   "photos": [
+    {
+     "file": "Toji 2015.JPG",
+     "author": "Kakidai",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "暁光の五重塔と枝垂れ桜 (To-ji in spring) 30 Mar, 2013 - panoramio.jpg",
+     "author": "Hiroaki Kaneko",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Sakura Style Zen (105518375).jpeg",
+     "author": "Chen Hung Yang",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Toji-pagoda-park-dec2013-.jpg",
+     "author": "Nesnad",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "東寺",
+    "en": "Tō-ji",
+    "zh": "東寺"
+   },
+   "buildings": "toji"
+  },
+  {
+   "id": "ryoanji",
+   "region": "rakuhoku",
+   "category": "temple",
+   "coords": [
+    135.71833,
+    35.03444
+   ],
+   "elevation": 98.3,
+   "camera": {
+    "heading": 200,
+    "pitch": -32,
+    "range": 550
+   },
+   "name": {
+    "zh-TW": "龍安寺石庭",
+    "ja": "龍安寺 石庭",
+    "en": "Ryōan-ji Rock Garden"
+   },
+   "summary": {
+    "zh-TW": "十五塊石頭散置在白砂上的枯山水，是世界最知名的禪宗庭園之一。",
+    "ja": "白砂に15の石を配した枯山水。世界で最も知られる禅の庭の一つです。",
+    "en": "Fifteen stones set in raked white gravel — one of the world's best-known Zen gardens."
+   },
+   "history": {
+    "zh-TW": "龍安寺由室町時代的武將細川勝元於 1450 年創建，屬臨濟宗妙心寺派。方丈前的石庭據說建於 15 世紀末，作者與含義至今不明；常說無論從哪個角度都看不到全部十五塊石頭。寺內刻有「吾唯足知」的蹲踞也很有名。1994 年登錄世界遺產。",
+    "ja": "龍安寺は1450年に室町時代の武将・細川勝元が創建した臨済宗妙心寺派の寺です。方丈の石庭は15世紀末ごろの作とされますが、作者も意図も謎のまま。どこから見ても15の石すべては一度に見えないといわれます。「吾唯足知」の蹲踞も有名です。1994年世界遺産登録。",
+    "en": "Ryōan-ji was founded in 1450 by the warlord Hosokawa Katsumoto and belongs to the Myōshin-ji school of Rinzai Zen. The rock garden is thought to date from the late 15th century, but its designer and meaning remain a mystery; it is often said that all fifteen stones can never be seen at once. The stone basin inscribed 'I only know contentment' is also famous. World Heritage Site since 1994."
+   },
+   "tips": {
+    "zh-TW": "坐在方丈緣側慢慢欣賞石庭；寺內鏡容池周邊四季皆美。",
+    "ja": "方丈の縁側に座ってゆっくり石庭を眺めましょう。鏡容池の周囲も四季折々に美しい。",
+    "en": "Sit on the veranda and take your time with the garden; Kyōyō-chi pond is lovely in every season."
+   },
+   "photos": [
+    {
+     "file": "250201 Ryoan-ji Kyoto Japan06s3.jpg",
+     "author": "663highland",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Cherry blossom at the rock garden of Ryōan-ji Temple in Kyoto, Japan.jpg",
+     "author": "Didier Moïse",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Ryoan-ji, Kyōto, Präfektur Kyōto, Japan - panoramio (1).jpg",
+     "author": "josef knecht",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Zen Garden of Ryoanji 3.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "panorama": {
+    "file": "Ryōan-ji temple's Rock(Zen) garden , 龍安寺 石庭 - panoramio (6).jpg",
+    "author": "z tanuki",
+    "license": "CC BY 3.0",
+    "width": 2824,
+    "height": 900
+   },
+   "wiki": {
+    "ja": "龍安寺",
+    "en": "Ryōan-ji",
+    "zh": "龍安寺"
+   },
+   "buildings": "kinkakuji"
+  },
+  {
+   "id": "shimogamo",
+   "region": "rakuhoku",
+   "category": "shrine",
+   "coords": [
+    135.77301,
+    35.03907
+   ],
+   "elevation": 60.2,
+   "camera": {
+    "heading": 20,
+    "pitch": -30,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "下鴨神社與糺之森",
+    "ja": "下鴨神社と糺の森",
+    "en": "Shimogamo Shrine & Tadasu Forest"
+   },
+   "summary": {
+    "zh-TW": "比平安京更古老的神社，參道穿過原始林「糺之森」，是葵祭的舞台。",
+    "ja": "平安京よりも古い歴史を持つ神社。原生林「糺の森」を抜ける参道は葵祭の舞台です。",
+    "en": "A shrine older than Kyoto itself, approached through the primeval Tadasu Forest — the stage of the Aoi Festival."
+   },
+   "history": {
+    "zh-TW": "下鴨神社正式名稱為賀茂御祖神社，是京都最古老的神社之一，在平安遷都前就已存在，被視為守護京都的神社。境內的糺之森約 12 公頃，保留了山城盆地的原生植被。東西兩座本殿為國寶。每年 5 月 15 日的葵祭有千年以上歷史，為京都三大祭之一。1994 年登錄世界遺產。",
+    "ja": "正式名称は賀茂御祖神社。平安遷都以前から鎮座する京都最古級の神社で、都の守護神として崇敬されてきました。約12ヘクタールの糺の森には山城盆地の原生林の姿が残ります。東西の本殿は国宝。5月15日の葵祭は千年以上の歴史を持つ京都三大祭の一つです。1994年世界遺産登録。",
+    "en": "Officially Kamo-mioya Jinja, this is one of Kyoto's oldest shrines, predating the founding of the capital, and has long been revered as its guardian. The 12-hectare Tadasu Forest preserves the original vegetation of the Yamashiro basin. Its two main halls are National Treasures. The Aoi Festival on 15 May, over a thousand years old, is one of Kyoto's three great festivals. World Heritage Site since 1994."
+   },
+   "tips": {
+    "zh-TW": "位於賀茂川與高野川交會處；夏天可在御手洗池進行「足付神事」。",
+    "ja": "賀茂川と高野川の合流点にあります。夏の土用には御手洗池で「足つけ神事」が行われます。",
+    "en": "It sits where the Kamo and Takano rivers meet. In midsummer visitors wade in the Mitarashi pond for good health."
+   },
+   "photos": [
+    {
+     "file": "Shimogamo-Jingya National Treasure World heritage Kyoto 国宝・世界遺産 下鴨神社 京都25.JPG",
+     "author": "Nekosuki",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Shimogamo-Jingya National Treasure World heritage Kyoto 国宝・世界遺産 下鴨神社 京都01.JPG",
+     "author": "Nekosuki",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "下鴨神社御手洗祭り - panoramio.jpg",
+     "author": "sonoki-m",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Shimogamo-Jingya National Treasure World heritage Kyoto 国宝・世界遺産 下鴨神社 京都06.JPG",
+     "author": "Nekosuki",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "panorama": {
+    "file": "Shimo kamo jinjya shrain , 下鴨神社 - panoramio (5).jpg",
+    "author": "z tanuki",
+    "license": "CC BY 3.0",
+    "width": 2353,
+    "height": 700
+   },
+   "wiki": {
+    "ja": "賀茂御祖神社",
+    "en": "Shimogamo Shrine",
+    "zh": "賀茂御祖神社"
+   }
+  },
+  {
+   "id": "sanjusangendo",
+   "region": "higashiyama",
+   "category": "temple",
+   "coords": [
+    135.77171,
+    34.98789
+   ],
+   "elevation": 38.5,
+   "camera": {
+    "heading": 110,
+    "pitch": -32,
+    "range": 550
+   },
+   "name": {
+    "zh-TW": "三十三間堂",
+    "ja": "三十三間堂",
+    "en": "Sanjūsangen-dō"
+   },
+   "summary": {
+    "zh-TW": "長約 120 公尺的大殿內，一千零一尊千手觀音像整齊排列，氣勢震撼。",
+    "ja": "長さ約120メートルのお堂に、1001体の千手観音像がずらりと並ぶ圧巻の光景です。",
+    "en": "Inside a hall some 120 m long stand 1,001 statues of the Thousand-armed Kannon in awe-inspiring rows."
+   },
+   "history": {
+    "zh-TW": "正式名稱為蓮華王院本堂，1164 年由平清盛為後白河上皇建造；1249 年燒毀後於 1266 年重建。因殿內柱間有 33 個間隔而得名。中尊千手觀音坐像由湛慶所作，2018 年連同 1001 尊立像全部被指定為國寶。江戶時代曾舉行沿著外廊射箭的「通し矢」比賽。",
+    "ja": "正式名は蓮華王院本堂。1164年に平清盛が後白河上皇のために建立し、1249年に焼失後、1266年に再建されました。柱間が33あることが名の由来です。湛慶作の中尊・千手観音坐像と1001体の立像は、2018年にすべて国宝に指定されました。江戸時代には軒下を射通す「通し矢」が行われました。",
+    "en": "Officially the main hall of Rengeō-in, it was built in 1164 by Taira no Kiyomori for the retired emperor Go-Shirakawa, burned in 1249 and rebuilt in 1266. The name means '33 bays', after the spaces between its pillars. The central seated Kannon by the sculptor Tankei and all 1,001 standing statues were designated National Treasures in 2018. In the Edo period archers competed to shoot arrows the length of its veranda."
+   },
+   "tips": {
+    "zh-TW": "堂內禁止攝影；每年 1 月中旬舉行「大的大會」射箭比賽。",
+    "ja": "堂内は撮影禁止。1月中旬には「大的大会」（通し矢）が行われます。",
+    "en": "No photography inside. An archery contest is held each January."
+   },
+   "photos": [
+    {
+     "file": "Sanjusangendo temple01s1408.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Sanjusangendo 2022.jpg",
+     "author": "Akonnchiroll",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Sanjusangendomawari, Higashiyama Ward, Kyoto, Kyoto Prefecture 605-0941, Japan - panoramio (1).jpg",
+     "author": "Fumihiko Ueno",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Kyoto 2013-10-23 (10987806086).jpg",
+     "author": "KimonBerlin",
+     "license": "CC BY-SA 2.0"
+    }
+   ],
+   "wiki": {
+    "ja": "三十三間堂",
+    "en": "Sanjūsangen-dō",
+    "zh": "三十三間堂"
+   },
+   "buildings": "sanjusangendo"
+  },
+  {
+   "id": "daigoji",
+   "region": "rakuchu",
+   "category": "temple",
+   "coords": [
+    135.81944,
+    34.95111
+   ],
+   "elevation": 43.3,
+   "camera": {
+    "heading": 250,
+    "pitch": -28,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "醍醐寺",
+    "ja": "醍醐寺",
+    "en": "Daigo-ji"
+   },
+   "summary": {
+    "zh-TW": "京都最古老的木造建築五重塔所在地，豐臣秀吉曾在此舉辦盛大的「醍醐賞花」。",
+    "ja": "京都最古の木造建築・五重塔が建つ寺。豊臣秀吉が盛大な「醍醐の花見」を催しました。",
+    "en": "Home of Kyoto's oldest wooden building, a five-storey pagoda, and of Toyotomi Hideyoshi's legendary cherry-blossom party."
+   },
+   "history": {
+    "zh-TW": "醍醐寺於 874 年由理源大師聖寶在醍醐山上開創，為真言宗的大本山。五重塔完成於 951 年，是京都現存最古老的建築，屬國寶。1598 年豐臣秀吉在此舉行有一千三百人參加的「醍醐賞花」，並著手整修三寶院庭園。1994 年登錄世界遺產。",
+    "ja": "醍醐寺は874年、理源大師聖宝が醍醐山上に開いた真言宗の大本山です。951年完成の五重塔は京都に現存する最古の建造物で国宝。1598年には豊臣秀吉が約1300人を招いた「醍醐の花見」を催し、三宝院の庭園の整備も指示しました。1994年世界遺産登録。",
+    "en": "Daigo-ji was founded in 874 by the monk Shōbō on Mt. Daigo and is a head temple of Shingon Buddhism. Its five-storey pagoda, completed in 951, is the oldest surviving building in Kyoto and a National Treasure. In 1598 Toyotomi Hideyoshi hosted some 1,300 guests here for his famous cherry-blossom viewing and ordered the Sanbō-in garden remodelled. World Heritage Site since 1994."
+   },
+   "tips": {
+    "zh-TW": "春季櫻花與秋季紅葉都是京都數一數二；登上上醍醐需步行約 1 小時山路。",
+    "ja": "春の桜、秋の紅葉はいずれも京都屈指。上醍醐へは山道を約1時間歩きます。",
+    "en": "Its spring blossoms and autumn colours are among Kyoto's finest. The climb to Upper Daigo takes about an hour."
+   },
+   "photos": [
+    {
+     "file": "Daigoji Kyoto02bs4200.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Daigoji Sanboin Kyoto04n4592.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Benten-do in snow Daigo-ji, kyoto - panoramio.jpg",
+     "author": "ccfarmer",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Cherry Trees of Daigo-Ji Temple - panoramio.jpg",
+     "author": "Koichi Shibata",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "醍醐寺",
+    "en": "Daigo-ji",
+    "zh": "醍醐寺"
+   },
+   "buildings": "daigoji"
+  },
+  {
+   "id": "byodoin",
+   "region": "kyotofu",
+   "category": "temple",
+   "coords": [
+    135.80778,
+    34.88944
+   ],
+   "elevation": 19.4,
+   "camera": {
+    "heading": 290,
+    "pitch": -24,
+    "range": 600
+   },
+   "name": {
+    "zh-TW": "宇治 平等院鳳凰堂",
+    "ja": "宇治 平等院鳳凰堂",
+    "en": "Byōdō-in Phoenix Hall, Uji"
+   },
+   "summary": {
+    "zh-TW": "宛如鳳凰展翅的鳳凰堂倒映在阿字池中，正是日本十圓硬幣上的圖案。",
+    "ja": "翼を広げた鳳凰のような鳳凰堂が阿字池に映ります。十円玉に描かれている建物です。",
+    "en": "The Phoenix Hall, spreading its wings over the Aji pond, is the building on Japan's 10-yen coin."
+   },
+   "history": {
+    "zh-TW": "1052 年關白藤原賴通將父親藤原道長的別墅改為寺院，翌年建成阿彌陀堂，即鳳凰堂，以重現極樂淨土。堂內本尊阿彌陀如來坐像出自佛師定朝之手，屋頂上的一對鳳凰也曾出現在一萬圓紙鈔上。宇治同時也是日本茶的名產地。1994 年登錄世界遺產。",
+    "ja": "1052年、関白・藤原頼通が父・道長の別荘を寺に改め、翌年、極楽浄土を表した阿弥陀堂（鳳凰堂）を建てました。本尊の阿弥陀如来坐像は仏師・定朝の作。屋根の一対の鳳凰は一万円札にも描かれました。宇治は日本茶の名産地でもあります。1994年世界遺産登録。",
+    "en": "In 1052 the regent Fujiwara no Yorimichi converted his father Michinaga's villa into a temple and the next year built the Amida Hall — the Phoenix Hall — as a vision of the Pure Land paradise. The seated Amida Buddha inside is by the master sculptor Jōchō, and the pair of phoenixes on the roof once appeared on the 10,000-yen note. Uji is also one of Japan's great tea-growing areas. World Heritage Site since 1994."
+   },
+   "tips": {
+    "zh-TW": "進入鳳凰堂內部需另購入場券（名額有限）；別忘了品嚐宇治抹茶甜點。",
+    "ja": "鳳凰堂内部の拝観は別料金・人数制限あり。宇治抹茶のスイーツもぜひ。",
+    "en": "Entry to the Phoenix Hall interior requires a separate, limited ticket. Don't miss Uji matcha sweets."
+   },
+   "photos": [
+    {
+     "file": "Phoenix Hall, Byodo-in, November 2016 -01.jpg",
+     "author": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Renge Uji, Uji-shi, Kyōto-fu 611-0021, Japan - panoramio (2).jpg",
+     "author": "Fumihiko Ueno",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Byōdō-in Phoenix-Statue 09.2014.jpg",
+     "author": "Dr.InSide",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "平等院 Byodoin - panoramio (2).jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "平等院",
+    "en": "Byōdō-in",
+    "zh": "平等院"
+   },
+   "buildings": "byodoin"
+  },
+  {
+   "id": "amanohashidate",
+   "region": "kyotofu",
+   "category": "coast",
+   "coords": [
+    135.192,
+    35.57
+   ],
+   "elevation": 0.0,
+   "camera": {
+    "heading": 195,
+    "pitch": -26,
+    "range": 4200
+   },
+   "name": {
+    "zh-TW": "天橋立",
+    "ja": "天橋立",
+    "en": "Amanohashidate"
+   },
+   "summary": {
+    "zh-TW": "長約 3.6 公里、長滿松樹的沙洲橫越宮津灣，是「日本三景」之一。",
+    "ja": "宮津湾に延びる全長約3.6キロ、松並木の砂州。「日本三景」の一つです。",
+    "en": "A 3.6-km pine-covered sandbar across Miyazu Bay — one of Japan's Three Great Views."
+   },
+   "history": {
+    "zh-TW": "天橋立是由潮流與河川帶來的砂石長年堆積而成的沙洲，上面生長著數千棵松樹。神話中，這是伊邪那岐神往返天上的梯子倒下後所化成。江戶時代儒學者林春齋將它與松島、宮島並列為「日本三景」。從高處彎腰從胯下倒著看，沙洲彷彿飛龍升天，稱為「胯下觀景」。",
+    "ja": "天橋立は潮流と川が運んだ砂が長い年月をかけて堆積した砂州で、数千本の松が茂ります。神話では、イザナギノミコトが天に通うための梯子が倒れてできたと伝えられます。江戸時代の儒学者・林春斎が松島・宮島とともに「日本三景」に挙げました。高台から股の間に逆さに眺める「股のぞき」では、砂州が天に昇る龍のように見えます。",
+    "en": "The sandbar was built up over millennia by sand carried by currents and rivers, and thousands of pines grow along it. In myth it is the ladder the god Izanagi used to reach heaven, fallen into the sea. The Edo-period scholar Hayashi Gahō named it one of Japan's Three Great Views, with Matsushima and Miyajima. Bend over and look between your legs from the hillside — the famous 'matanozoki' — and the sandbar looks like a dragon flying into the sky."
+   },
+   "tips": {
+    "zh-TW": "北側的傘松公園（點「展望台視角」）與南側的天橋立觀景台都可「胯下觀景」；沙洲可步行或騎自行車通過。",
+    "ja": "北側の傘松公園（「展望台から見る」）と南側の天橋立ビューランドで股のぞきができます。砂州は徒歩や自転車で渡れます。",
+    "en": "Try matanozoki from Kasamatsu Park to the north (tap 'Viewpoint') or View Land to the south. You can walk or cycle the length of the sandbar."
+   },
+   "photos": [
+    {
+     "file": "Amanohashidate view from Mt Moju02s3s4592.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Amanohashidate view from Mt Moju01s3s4200.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Amanohashidate - panoramio (1).jpg",
+     "author": "Johnny Guitaro",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Amanohashidate (4573537892).jpg",
+     "author": "KimonBerlin",
+     "license": "CC BY-SA 2.0"
+    }
+   ],
+   "viewpoint": {
+    "coords": [
+     135.19512,
+     35.58676
+    ],
+    "elevation": 140.7
+   },
+   "wiki": {
+    "ja": "天橋立",
+    "en": "Amanohashidate",
+    "zh": "天橋立"
+   }
+  },
+  {
+   "id": "ine-funaya",
+   "region": "kyotofu",
+   "category": "village",
+   "coords": [
+    135.2867,
+    35.6752
+   ],
+   "elevation": 0.1,
+   "camera": {
+    "heading": 330,
+    "pitch": -28,
+    "range": 1600
+   },
+   "name": {
+    "zh-TW": "伊根舟屋",
+    "ja": "伊根の舟屋",
+    "en": "Ine Funaya Boathouses"
+   },
+   "summary": {
+    "zh-TW": "約兩百三十棟舟屋沿著伊根灣排列，一樓是停船的船庫、二樓是住家，宛如浮在海上。",
+    "ja": "伊根湾に沿って約230軒の舟屋が並びます。1階は船のガレージ、2階は住まいで、海に浮かぶような景観です。",
+    "en": "Some 230 boathouses line Ine Bay — boats on the ground floor, homes above — seeming to float on the water."
+   },
+   "history": {
+    "zh-TW": "伊根灣三面環山、灣口有青島擋住外海浪潮，加上潮差只有約 50 公分，漁民得以把房屋直接蓋在水邊，形成獨特的舟屋聚落。伊根浦在 2005 年成為全日本第一個被選為重要傳統建造物群保存地區的漁村。",
+    "ja": "伊根湾は三方を山に囲まれ、湾口の青島が外海の波を防ぎ、潮の干満差も約50センチと小さいため、漁師たちは水際に直接家を建て、独特の舟屋群が生まれました。伊根浦は2005年、漁村として全国で初めて重要伝統的建造物群保存地区に選定されました。",
+    "en": "Ine Bay is ringed by mountains, sheltered from the open sea by Aoshima island, and has a tidal range of only about 50 cm, so fishermen could build right at the water's edge. In 2005 Ine-ura became the first fishing village in Japan to be designated an Important Preservation District for Groups of Traditional Buildings."
+   },
+   "tips": {
+    "zh-TW": "搭乘伊根灣遊覽船可從海上欣賞舟屋，還能餵海鷗；部分舟屋改建為咖啡廳與民宿。",
+    "ja": "伊根湾めぐり遊覧船で海から舟屋を眺められ、カモメへの餌やりも人気。舟屋カフェや宿もあります。",
+    "en": "Take the Ine Bay cruise to see the boathouses from the water (the gulls will follow you). Some boathouses are now cafés and inns."
+   },
+   "photos": [
+    {
+     "file": "Funaya in Ine Town, Yosa District, Kyoto Prefecture 003.jpg",
+     "author": "Naokijp",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Kameshima, Ine, Yosa District, Kyoto Prefecture 626-0424, Japan - panoramio (22).jpg",
+     "author": "kiwa dokokano",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Kameshima, Ine, Yosa District, Kyoto Prefecture 626-0424, Japan - panoramio (29).jpg",
+     "author": "kiwa dokokano",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Kameshima, Ine, Yosa District, Kyoto Prefecture 626-0424, Japan - panoramio.jpg",
+     "author": "kiwa dokokano",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "panorama": {
+    "file": "Ine landscape.JPG",
+    "author": "9b0z1b",
+    "license": "CC BY-SA 4.0",
+    "width": 6096,
+    "height": 2448
+   },
+   "wiki": {
+    "ja": "伊根の舟屋",
+    "en": "Ine-ura"
+   },
+   "buildings": "ine"
+  },
+  {
+   "id": "miyama",
+   "region": "kyotofu",
+   "category": "village",
+   "coords": [
+    135.6222,
+    35.311
+   ],
+   "elevation": 243.4,
+   "camera": {
+    "heading": 160,
+    "pitch": -30,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "美山茅草屋之里（北村）",
+    "ja": "美山かやぶきの里（北村）",
+    "en": "Miyama Kayabuki-no-Sato (Kita Village)"
+   },
+   "summary": {
+    "zh-TW": "山谷間保留數十棟茅草屋頂民家的寧靜山村，被稱為日本的原鄉風景。",
+    "ja": "山あいに数十棟のかやぶき民家が残る静かな山里。日本の原風景と呼ばれます。",
+    "en": "A quiet mountain hamlet of dozens of thatched-roof farmhouses — often called the landscape of Japan's heart."
+   },
+   "history": {
+    "zh-TW": "美山町北村約五十戶人家中，有近四十棟仍保留茅草屋頂，多建於江戶時代中期至明治時代。1993 年被選為重要傳統建造物群保存地區。由於茅草屋怕火，村裡設有放水槍，每年春秋舉行一齊放水的消防演習，噴水景象成為名景。",
+    "ja": "美山町北集落では約50戸のうち40棟近くがかやぶき屋根を残し、その多くは江戸時代中期から明治時代に建てられました。1993年に重要伝統的建造物群保存地区に選定。火に弱いかやぶき屋根を守るため放水銃が設けられ、春と秋の一斉放水訓練は名物となっています。",
+    "en": "Of the roughly fifty households in Kita village, nearly forty still have thatched roofs, most built between the mid-Edo and Meiji periods. The hamlet was protected as an Important Preservation District in 1993. Because thatch burns easily, the village has water cannons, and the spring and autumn drill in which they all fire at once has become a famous sight."
+   },
+   "tips": {
+    "zh-TW": "冬季的「雪燈廊」點燈活動把雪中茅草屋照得如夢似幻；村內為居民生活空間，請保持安靜。",
+    "ja": "冬の「雪灯廊」では雪のかやぶき屋根が幻想的に照らされます。住民の生活の場なので静かに見学を。",
+    "en": "The winter Snow Lantern event lights the snow-covered roofs beautifully. People live here, so please keep your voice down."
+   },
+   "photos": [
+    {
+     "file": "美山のかやぶきの里 (Kayabuku-no-Sato in Miyama) 22 Jun, 2013 - panoramio.jpg",
+     "author": "Hiroaki Kaneko",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "かやぶきの里2021-01-03.jpg",
+     "author": "経済特区",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "かやぶきの里2021-01-16.jpg",
+     "author": "経済特区",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "かやぶきの里2021-01-26.jpg",
+     "author": "経済特区",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "美山町北",
+    "en": "Kitamura, Miyama"
+   },
+   "buildings": "miyama"
+  }
+ ]
+}

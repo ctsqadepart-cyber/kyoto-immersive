@@ -1,0 +1,58 @@
+{
+ "routes": [
+  {
+   "id": "higashiyama",
+   "color": "#ff9f43",
+   "cruiseAltitude": 450,
+   "stops": ["sanjusangendo", "kiyomizu-dera", "gion", "heian-jingu", "ginkakuji"],
+   "name": {"zh-TW": "東山經典散步", "ja": "東山王道さんぽ", "en": "Classic Higashiyama Walk"},
+   "description": {"zh-TW": "從三十三間堂出發，登上清水舞台，穿過祇園花見小路，經平安神宮走到銀閣寺。", "ja": "三十三間堂から清水の舞台へ。祇園・花見小路を抜け、平安神宮を経て銀閣寺まで歩きます。", "en": "From Sanjūsangen-dō up to the Kiyomizu stage, through Gion's Hanamikōji, past Heian Shrine to Ginkaku-ji."},
+   "duration": {"zh-TW": "建議 1 天", "ja": "目安 1日", "en": "1 day"}
+  },
+  {
+   "id": "rakusei",
+   "color": "#1dd1a1",
+   "cruiseAltitude": 650,
+   "stops": ["kinkakuji", "ryoanji", "arashiyama"],
+   "name": {"zh-TW": "金閣寺與嵐山", "ja": "金閣寺と嵐山", "en": "Kinkaku-ji & Arashiyama"},
+   "description": {"zh-TW": "金光閃耀的金閣、龍安寺的石庭，最後到嵐山渡月橋與竹林小徑。", "ja": "輝く金閣、龍安寺の石庭、そして嵐山の渡月橋と竹林の小径へ。", "en": "The shining Golden Pavilion, Ryōan-ji's rock garden, then Arashiyama's Togetsukyō Bridge and bamboo grove."},
+   "duration": {"zh-TW": "建議 1 天", "ja": "目安 1日", "en": "1 day"}
+  },
+  {
+   "id": "imperial",
+   "color": "#c8a2ff",
+   "cruiseAltitude": 500,
+   "stops": ["shimogamo", "kyoto-gosho", "nijo-castle", "toji"],
+   "name": {"zh-TW": "千年古都中軸線", "ja": "千年の都・洛中めぐり", "en": "Heart of the Ancient Capital"},
+   "description": {"zh-TW": "從糺之森的下鴨神社南下，經京都御所、二條城，抵達平安京唯一留存的官寺東寺。", "ja": "糺の森の下鴨神社から南へ。京都御所、二条城を経て、平安京で唯一残る官寺・東寺へ。", "en": "South from Shimogamo Shrine's ancient forest, past the Imperial Palace and Nijō Castle to Tō-ji, the last surviving temple of Heian-kyō."},
+   "duration": {"zh-TW": "建議 1 天", "ja": "目安 1日", "en": "1 day"}
+  },
+  {
+   "id": "inari-uji",
+   "color": "#ff5e57",
+   "cruiseAltitude": 800,
+   "stops": ["fushimi-inari", "daigoji", "byodoin"],
+   "name": {"zh-TW": "千本鳥居與宇治", "ja": "千本鳥居と宇治", "en": "Thousand Torii & Uji"},
+   "description": {"zh-TW": "穿越伏見稻荷的千本鳥居，走訪醍醐寺五重塔，再到十圓硬幣上的宇治平等院。", "ja": "伏見稲荷の千本鳥居をくぐり、醍醐寺の五重塔を経て、十円玉の宇治・平等院へ。", "en": "Through Fushimi Inari's thousand torii, past Daigo-ji's pagoda, to Uji's Byōdō-in from the 10-yen coin."},
+   "duration": {"zh-TW": "建議 1 天", "ja": "目安 1日", "en": "1 day"}
+  },
+  {
+   "id": "sea-kyoto",
+   "color": "#54a0ff",
+   "cruiseAltitude": 1500,
+   "stops": ["miyama", "amanohashidate", "ine-funaya"],
+   "name": {"zh-TW": "森之京都・海之京都", "ja": "森の京都・海の京都", "en": "Kyoto's Forests & Sea"},
+   "description": {"zh-TW": "從美山的茅草屋聚落向北飛越丹波山地，眺望日本三景天橋立，最後抵達伊根的舟屋。", "ja": "美山のかやぶきの里から丹波の山々を越えて北へ。日本三景・天橋立を眺め、伊根の舟屋へ。", "en": "From Miyama's thatched village north over the Tamba hills to Amanohashidate, one of Japan's Three Views, and the boathouses of Ine."},
+   "duration": {"zh-TW": "建議 2 天", "ja": "目安 2日", "en": "2 days"}
+  },
+  {
+   "id": "grand",
+   "color": "#feca57",
+   "cruiseAltitude": 1200,
+   "stops": ["byodoin", "fushimi-inari", "kiyomizu-dera", "nijo-castle", "kinkakuji", "arashiyama", "amanohashidate"],
+   "name": {"zh-TW": "京都府縱貫大旅行", "ja": "京都府縦断グランドツアー", "en": "Grand Tour Across Kyoto"},
+   "description": {"zh-TW": "從南方的宇治一路北上，串起京都市區的世界遺產，最後飛越丹波高原直達日本海的天橋立。", "ja": "南の宇治から北へ、市内の世界遺産を結び、丹波高原を越えて日本海の天橋立まで。", "en": "North from Uji through the city's World Heritage sites, then over the Tamba Highlands to Amanohashidate on the Sea of Japan."},
+   "duration": {"zh-TW": "建議 3～4 天", "ja": "目安 3〜4日", "en": "3–4 days"}
+  }
+ ]
+}
